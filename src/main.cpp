@@ -2,7 +2,7 @@
 ---------------------------------------------
 Controlling WS2812B LED strip, Christmas 2017
 
-Author: Peter Javorsky, MSc.
+Author: OM7TEK
 
 Date: 13.12.2017
 ---------------------------------------------
